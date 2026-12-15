@@ -22,4 +22,7 @@ You can check out my biggest projects as my organizations:
 
 Thank you for visiting <3
 
+<img src="https://github.com/user-attachments/assets/850ddf1e-1900-435a-886b-4300b8fd6468" width="100%">
+
+
 Check out {[my website](https://haxs.dev/)}!<br>
