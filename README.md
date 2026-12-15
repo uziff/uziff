@@ -13,7 +13,7 @@ I wouldn't say I am a "perfectionist" but i am very passionate about designing w
 ## My Projects
 I work on small scripts and utilities and small things that make me happy. I dont publish everything here, so assume i made more projects for myself than 
 But I also spend some time on long-lasting projects.
-You can check out my biggest projects as my organizations:
+You can check out my biggest projects in my organizations and websites:
 - **[[Hax MultiTool](https://github.com/Hax-MultiTool)]**
 - **[[Monochroma](https://github.com/monochroma-sp3)]**
 - **[The Uzif Network]** coming soon..
