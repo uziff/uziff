@@ -11,12 +11,12 @@ I make a lot of projects, I'm constantly chasing new ideas and I love helping ou
 I wouldn't say I am a "perfectionist" but i am very passionate about designing websites, apps and overall projects that _feel_ good.
 
 ## My Projects
-I work on small scripts and utilities and small things that make me happy.
+I work on small scripts and utilities and small things that make me happy. I dont publish everything here, so assume i made more projects for myself than 
 But I also spend some time on long-lasting projects.
 You can check out my biggest projects as my organizations:
-- **[Hax MultiTool]**
-- **[Monochroma]**
-- **[The Uzif Network]**
+- **[[Hax MultiTool](https://github.com/Hax-MultiTool)]**
+- **[[Monochroma](https://github.com/monochroma-sp3)]**
+- **[The Uzif Network]** coming soon..
 
 
 
