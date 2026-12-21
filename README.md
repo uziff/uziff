@@ -17,7 +17,7 @@ You can check out my biggest projects in my organizations and websites:
 - **[[Hax MultiTool](https://github.com/Hax-MultiTool)]**
 - **[[Monochroma](https://github.com/monochroma-sp3)]**
 - **[[Friday](https://github.com/uziff/Friday)]**
-- **[The Uzif Network]** coming soon..
+- **[The Uzif Network](https://github.com/uzif-net)**
 
 
 
